@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_new_game",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_new_game",
+  "parent":{
+    "name":"final1",
+    "path":"final1.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
