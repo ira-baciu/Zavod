@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_zavod_runtime",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_zavod_runtime",
+  "parent":{
+    "name":"RockBottom1",
+    "path":"RockBottom1.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

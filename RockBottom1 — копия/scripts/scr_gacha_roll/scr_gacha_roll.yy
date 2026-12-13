@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_gacha_roll",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_gacha_roll",
+  "parent":{
+    "name":"RockBottom1",
+    "path":"RockBottom1.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
